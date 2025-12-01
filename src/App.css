@@ -1,0 +1,285 @@
+/* 🌐 Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🖋 Typography */
+body {
+  font-family: "Inter", "Poppins", "Roboto", sans-serif;
+  background-color: #ffffff;
+  color: #111827;
+  line-height: 1.6;
+}
+
+/* 🔳 Container */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #333 !important;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* Buttons */
+.btn-primary {
+  font-weight: 600;
+  padding: 10px 26px;
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 80px 0;
+}
+
+.hero-section h1 {
+  font-weight: 700;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  color: #6c757d;
+}
+
+/* Hero Images */
+.hero-section img {
+  border-radius: 10px;
+  object-fit: cover;
+  width: 100%;
+  box-shadow: rgba(0, 0, 0, 0.07) 0px 4px 12px;
+}
+.depart-section {
+  background: #fff;
+}
+
+.depart-card {
+  border-radius: 14px;
+  border: 1px solid rgba(0,0,0,0.15);
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.depart-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.15);
+}
+
+.depart-img {
+  width: 85px;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.depart-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #101828;
+}
+
+.depart-desc {
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 0;
+}
+
+.depart-icons svg {
+  font-size: 16px;
+  color: #000;
+  opacity: 0.7;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.depart-icons svg:hover {
+  opacity: 1;
+  color: #0d6efd;
+}
+
+.section-title {
+  font-size: 32px;
+  color: #08132b;
+}
+
+.team-card {
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.team-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.team-info {
+  padding: 16px;
+  border-radius: 12px;
+  background: #fff;
+  text-align: center;
+}
+
+.team-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.team-role {
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 12px;
+}
+
+.team-icons > * {
+  margin: 0 8px;
+  font-size: 16px;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+.team-icons > *:hover {
+  opacity: 1;
+  color: #0d6efd;
+}
+
+.highlight {
+  color: #0d6efd;
+}
+.counter-section img {
+  width: 60px;
+}
+
+.counter-section {
+  padding: 60px 0;
+  background: #1e1e1e;
+  color: #fff;
+}
+
+.counter-number {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.counter-title {
+  color: #bfbfbf;
+  font-size: 16px;
+}
+.join-team-section {
+  background: #f8f9fc;
+}
+
+.join-box {
+  background: #ffffff;
+  border-radius: 22px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+.email-input-wrap {
+  gap: 12px;
+}
+
+.email-input {
+  height: 50px;
+  border-radius: 50px;
+  padding-left: 20px;
+  box-shadow: none;
+  border: 1px solid #e5e7eb;
+}
+
+.send-btn {
+  background-color: #0d99ff;
+  padding: 10px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  border: none;
+}
+
+.send-btn:hover {
+  background-color: #0b83da;
+}
+
+.image-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.image-wrapper::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: #eae5da;
+  border-radius: 50% 50% 0 50%;
+  right: 30px;
+  top: 20px;
+  z-index: 0;
+}
+.depart-card {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  position: relative;
+}
+
+.depart-icons svg {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.depart-icons svg:hover {
+  opacity: 0.7;
+}
+
+.team-image {
+  width: 100%;
+  max-width: 380px;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-section {
+  background: #201F1D;
+  padding-top: 120px;    /* 🔥 newsletter ke liye space */
+  padding-bottom: 40px;
+  color: #fff;
+  position: relative;
+}
+
+/* Description */
+.footer-section p {
+  color: #cfcfcf;
+  font-size: 15px;
+  line-height: 26px;
+}
+
+/* Social Icons */
+.social-icon {
+  width: 40px;
+  height: 40px;
+}
